@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://portfolio-web.great-site.net/preview-banner.png" alt="Dawood Tariq — Web Developer & Designer" width="100%" />
+<img src="https://devservices-pk.vercel.app/preview-banner.png" alt="Dawood Tariq — Web Developer & Designer" width="100%" />
 
 # Hi, I'm Dawood Tariq 👋
 
 ### Web Developer & Designer · Founder of DevServices
 
-📍 Khanewal, Punjab, Pakistan &nbsp;·&nbsp; 🌐 [portfolio-web.great-site.net](https://portfolio-web.great-site.net/)
+📍 Khanewal, Punjab, Pakistan &nbsp;·&nbsp; 🌐 [devservices-pk.vercel.app](https://devservices-pk.vercel.app/)
 
 *I build fast, high-converting websites and online stores that turn visitors into leads and customers.*
 
@@ -40,11 +40,11 @@
 
 15+ live projects across healthcare, e-commerce, restaurants, real estate, media and more — including **Right Media**, **StackWise IT & AI Services**, **Community First Healthcare**, **DFW Luxury Rides** and **Other Sibling**.
 
-👉 See them all with live links on my **[portfolio](https://portfolio-web.great-site.net/#portfolio)**.
+👉 See them all with live links on my **[portfolio](https://devservices-pk.vercel.app/#portfolio)**.
 
 ## 📬 Let's Build Something
 
-- 🌐 **Website:** [portfolio-web.great-site.net](https://portfolio-web.great-site.net/)
+- 🌐 **Website:** [devservices-pk.vercel.app](https://devservices-pk.vercel.app/)
 - 📧 **Email:** [reach.dawoodtariq@gmail.com](mailto:reach.dawoodtariq@gmail.com)
 - 💬 **WhatsApp:** [+92 309 2927512](https://wa.me/923092927512)
 - 💼 **LinkedIn:** [linkedin.com/in/dawood-capital](https://linkedin.com/in/dawood-capital)
