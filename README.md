@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://devservices-pk.vercel.app/preview-banner.png" alt="Dawood Tariq — Web Developer & Designer" width="100%" />
+<img src="https://devservices-pk.vercel.app/preview-banner.png?v=3" alt="Dawood Tariq — Web Developer & Designer" width="100%" />
 
 # Hi, I'm Dawood Tariq 👋
 
